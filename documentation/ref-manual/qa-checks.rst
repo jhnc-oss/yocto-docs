@@ -639,6 +639,32 @@ other things in the patches, those can be discarded.
 Checks that a recipe inheriting :ref:`ref-classes-setuptools3` has a
 PEP517-compliant backend.
 
+.. _qa-check-perl-rdeps:
+
+``perl-rdeps``
+--------------
+
+``<packagename> uses Perl modules not provided by its RDEPENDS: <modules> Consider: RDEPENDS:<packagename> += "<packages>" [perl-rdeps]``
+
+Checks that the Perl modules used by the ``.pm``, ``.pl`` and ``.t`` files
+and Perl scripts in a package are provided by the package itself or by its
+runtime dependencies (:term:`RDEPENDS`, followed recursively). The required
+modules are found with ``perl.req`` from ``perl-generators-native``, and the
+provided ones from the ``perl()`` provides and file lists in the package
+data. The message suggests the packages that provide the missing modules,
+to add to :term:`RDEPENDS`.
+
+This check is not enabled by default. To enable it, add it to
+:term:`WARN_QA` or :term:`ERROR_QA`::
+
+   WARN_QA:append = " perl-rdeps"
+
+``perl.req`` cannot tell optional modules apart, for example modules only
+loaded when available, so a report can be a false positive. Modules that no
+package in the package data provides are only logged in the task log, not
+reported. Since the check uses the package data of the dependencies, build
+them first for complete results.
+
 .. _qa-check-perllocalpod:
 
 ``perllocalpod``
