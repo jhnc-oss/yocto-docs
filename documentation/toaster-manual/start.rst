@@ -1,6 +1,4 @@
 .. SPDX-License-Identifier: CC-BY-SA-2.0-UK
-.. Set default pygments highlighting to shell for this document
-.. highlight:: shell
 
 ************************
 Preparing to Use Toaster

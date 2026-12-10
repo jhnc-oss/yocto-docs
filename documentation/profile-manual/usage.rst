@@ -1,5 +1,4 @@
 .. SPDX-License-Identifier: CC-BY-SA-2.0-UK
-.. highlight:: shell
 
 ***************************************************************
 Basic Usage (with examples) for each of the Yocto Tracing Tools
