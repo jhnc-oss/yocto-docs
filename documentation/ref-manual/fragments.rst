@@ -70,25 +70,33 @@ From the list obtained with the :ref:`ref-bitbake-config-build-list-fragments`
 command, you can determine which fragments can be enabled for your build.
 
 For example, the following command would enable the
-:ref:`ref-fragments-core-yocto-sstate-mirror-cdn` fragment::
+:ref:`ref-fragments-core-yocto-sstate-mirror-cdn` fragment:
+
+.. code-block:: console
 
    $ bitbake-config-build enable-fragment oe-core/yocto/sstate-mirror-cdn
 
 .. note::
 
-   Multiple fragments can be enabled at once with the same command::
+   Multiple fragments can be enabled at once with the same command:
+
+   .. code-block:: console
 
       $ bitbake-config-build enable-fragment <fragment1> <fragment2> ...
 
 :term:`Built-in fragments <Built-in Fragment>` are enabled the same way, and
 their values are defined from the command-line directly. For example, the
 following command sets the ``qemuarm64`` :term:`MACHINE` through the
-:ref:`ref-fragments-builtin-core-machine` fragment::
+:ref:`ref-fragments-builtin-core-machine` fragment:
+
+.. code-block:: console
 
    $ bitbake-config-build enable-fragment machine/qemuarm64
 
 This fragment can be overridden from the command-line by setting it to another
-value, for example::
+value, for example:
+
+.. code-block:: console
 
    $ bitbake-config-build enable-fragment machine/qemux86-64
 
@@ -116,18 +124,24 @@ command. The list of enabled fragments can be obtained with
 :ref:`ref-bitbake-config-build-list-fragments`.
 
 For example, the following command disables the
-:ref:`ref-fragments-core-yocto-sstate-mirror-cdn` fragment::
+:ref:`ref-fragments-core-yocto-sstate-mirror-cdn` fragment:
+
+.. code-block:: console
 
    $ bitbake-config-build disable-fragment oe-core/yocto/sstate-mirror-cdn
 
 Likewise, :term:`Built-in Fragments <Built-in Fragment>` are disabled the
-same way. For example, this would disable the ``machine/qemuarm64`` fragment::
+same way. For example, this would disable the ``machine/qemuarm64`` fragment:
+
+.. code-block:: console
 
    $ bitbake-config-build disable-fragment machine/qemuarm64
 
 .. note::
 
-   Multiple fragments can be disabled at once with the same command::
+   Multiple fragments can be disabled at once with the same command:
+
+   .. code-block:: console
 
       $ bitbake-config-build disable-fragment <fragment1> <fragment2>
 
@@ -140,7 +154,9 @@ The :ref:`ref-bitbake-config-build-disable-all-fragments` command disables all o
 currently enabled fragments.  The list of enabled fragments can be obtained with
 :ref:`ref-bitbake-config-build-list-fragments`.
 
-This command is run without arguments::
+This command is run without arguments:
+
+.. code-block:: console
 
    $ bitbake-config-build disable-all-fragments
 

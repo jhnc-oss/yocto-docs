@@ -203,7 +203,9 @@ system and gives an overview of their function and contents.
       system. Separate multiple entries using spaces.
 
       As an example, use the following form to add an ``shlib`` provider of
-      shlibname in packagename with the optional version::
+      shlibname in packagename with the optional version:
+
+      .. code-block:: text
 
          shlibname:packagename[_version]
 
@@ -873,7 +875,9 @@ system and gives an overview of their function and contents.
       BitBake remote server.
 
       Use the following format to export the variable to the BitBake
-      environment::
+      environment:
+
+      .. code-block:: console
 
          $ export BBSERVER=localhost:$port
 
@@ -926,7 +930,9 @@ system and gives an overview of their function and contents.
    :term:`BP`
       The base recipe name and version but without any special recipe name
       suffix (i.e. ``-native``, ``lib64-``, and so forth). :term:`BP` is
-      comprised of the following::
+      comprised of the following:
+
+      .. code-block:: text
 
          ${BPN}-${PV}
 
@@ -2047,7 +2053,9 @@ system and gives an overview of their function and contents.
       The destination directory. The location in the :term:`Build Directory`
       where components are installed by the
       :ref:`ref-tasks-install` task. This location defaults
-      to::
+      to:
+
+      .. code-block:: text
 
          ${WORKDIR}/image
 
@@ -2529,7 +2537,9 @@ system and gives an overview of their function and contents.
       You can set this directory by defining the :term:`DL_DIR` variable in the
       :ref:`structure-build-conf-local.conf` file. This directory is self-maintaining and you
       should not have to touch it. By default, the directory is
-      ``downloads`` in the :term:`Build Directory`::
+      ``downloads`` in the :term:`Build Directory`:
+
+      .. code-block:: text
 
          #DL_DIR ?= "${TOPDIR}/downloads"
 
@@ -2942,7 +2952,9 @@ system and gives an overview of their function and contents.
       ``useradd`` or ``usermod``, but only hashed.
 
       Here is an example that adds two users named "tester-jim" and "tester-sue" and assigns
-      passwords. First on host, create the (escaped) password hash::
+      passwords. First on host, create the (escaped) password hash:
+
+      .. code-block:: console
 
          $ printf "%q" $(mkpasswd -m sha256crypt tester01)
 
@@ -3220,7 +3232,9 @@ system and gives an overview of their function and contents.
 
       You can take advantage of this searching behavior in useful ways. For
       example, consider a case where there is the following directory structure
-      for general and machine-specific configurations::
+      for general and machine-specific configurations:
+
+      .. code-block:: text
 
          files/defconfig
          files/MACHINEA/defconfig
@@ -3691,7 +3705,9 @@ system and gives an overview of their function and contents.
 
       -  Use the script file from the U-Boot shell. The name of the script in
          FIT image is ``bootscr-${FIT_UBOOT_ENV}``. This example loads the FIT
-         image from a TFTP server::
+         image from a TFTP server:
+
+         .. code-block:: shell
 
             tftp $loadaddr $fit_tftp_path
             source $loadaddr#bootscr-boot.cmd
@@ -4393,7 +4409,9 @@ system and gives an overview of their function and contents.
    :term:`IMAGE_MANIFEST`
       The manifest file for the image. This file lists all the installed
       packages that make up the image. The file contains package
-      information on a line-per-package basis as follows::
+      information on a line-per-package basis as follows:
+
+      .. code-block:: text
 
           packagename packagearch version
 
@@ -4584,7 +4602,9 @@ system and gives an overview of their function and contents.
       the generated image, a requested size for the image, and requested
       additional free disk space to be added to the image. Programatically,
       the build system determines the final size of the generated image as
-      follows::
+      follows:
+
+      .. code-block:: text
 
          if (image-du * overhead) < rootfs-size:
              internal-rootfs-size = rootfs-size + xspace
@@ -5709,7 +5729,9 @@ system and gives an overview of their function and contents.
       Provides a short description of a configuration fragment. You use
       this variable in the ``.scc`` file that describes a configuration
       fragment file. Here is the variable used in a file named ``smp.scc``
-      to describe SMP being enabled::
+      to describe SMP being enabled:
+
+      .. code-block:: text
 
           define KFEATURE_DESCRIPTION "Enable SMP"
 
@@ -5761,7 +5783,9 @@ system and gives an overview of their function and contents.
 
       -  ``prefer-modules``: prefer a kernel configuration to be set as ``m``
          instead of the default value ``y`` if the kernel configuration was
-         defined as follows::
+         defined as follows:
+
+         .. code-block:: kconfig
 
             CONFIG_FOO=y # OVERRIDE:$MODULE_OR_Y
 
@@ -5982,7 +6006,9 @@ system and gives an overview of their function and contents.
          LICENSE_FLAGS_DETAILS[FooBar-EULA] = "For further details, see https://example.com/eula."
 
       If ``Foobar-EULA`` isn't in :term:`LICENSE_FLAGS_ACCEPTED`, the
-      error message is more useful::
+      error message is more useful:
+
+      .. code-block:: text
 
         Has a restricted license 'FooBar-EULA' which is not listed in your LICENSE_FLAGS_ACCEPTED.
         For further details, see https://example.com/eula.
@@ -6036,7 +6062,9 @@ system and gives an overview of their function and contents.
       Defining this variable essentially sets the Linux kernel
       configuration item ``CONFIG_LOCALVERSION``, which is visible through
       the ``uname`` command. Here is an example that shows the extension
-      assuming it was set as previously shown::
+      assuming it was set as previously shown:
+
+      .. code-block:: console
 
          $ uname -r
          3.7.0-rc8-custom
@@ -6460,7 +6488,9 @@ system and gives an overview of their function and contents.
       target systems to be put into different subdirectories of the same
       output directory.
 
-      The default value of this variable is::
+      The default value of this variable is:
+
+      .. code-block:: text
 
          ${PACKAGE_ARCH}${TARGET_VENDOR}-${TARGET_OS}
 
@@ -6820,7 +6850,9 @@ system and gives an overview of their function and contents.
          Project Development Tasks Manual for more information.
 
    :term:`P`
-      The recipe name and version. :term:`P` is comprised of the following::
+      The recipe name and version. :term:`P` is comprised of the following:
+
+      .. code-block:: text
 
          ${PN}-${PV}
 
@@ -7174,7 +7206,9 @@ system and gives an overview of their function and contents.
       recipe on a per-recipe basis. :term:`PACKAGECONFIG` blocks are defined in
       recipes when you specify features and then arguments that define
       feature behaviors. Here is the basic block structure (broken over
-      multiple lines for readability)::
+      multiple lines for readability):
+
+      .. code-block:: text
 
          PACKAGECONFIG ??= "f1 f2 f3 ..."
          PACKAGECONFIG[f1] = "\
@@ -7258,13 +7292,17 @@ system and gives an overview of their function and contents.
 
       Consider the following example of a :ref:`ref-classes-cmake` recipe with a systemd service
       in which :term:`PACKAGECONFIG` is used to transform the systemd service
-      into a feature that can be easily enabled or disabled via :term:`PACKAGECONFIG`::
+      into a feature that can be easily enabled or disabled via :term:`PACKAGECONFIG`:
+
+      .. code-block:: text
 
          example.c
          example.service
          CMakeLists.txt
 
-      The ``CMakeLists.txt`` file contains::
+      The ``CMakeLists.txt`` file contains:
+
+      .. code-block:: cmake
 
          if(WITH_SYSTEMD)
             install(FILES ${PROJECT_SOURCE_DIR}/example.service DESTINATION /etc/systemd/systemd)
@@ -7314,7 +7352,9 @@ system and gives an overview of their function and contents.
 
    :term:`PACKAGES`
       The list of packages the recipe creates. The default value is the
-      following::
+      following:
+
+      .. code-block:: text
 
          ${PN}-src ${PN}-dbg ${PN}-staticdev ${PN}-dev ${PN}-doc ${PN}-locale ${PACKAGE_BEFORE_PN} ${PN}
 
@@ -7502,7 +7542,9 @@ system and gives an overview of their function and contents.
    :term:`PKGD`
       Points to the destination directory for files to be packaged before
       they are split into individual packages. This directory defaults to
-      the following::
+      the following:
+
+      .. code-block:: text
 
          ${WORKDIR}/package
 
@@ -7514,7 +7556,9 @@ system and gives an overview of their function and contents.
       :ref:`ref-tasks-packagedata` task packages data
       for each recipe and installs it into this shared area.
       This directory defaults to the following, which you should not
-      change::
+      change:
+
+      .. code-block:: text
 
          ${TMPDIR}/pkgdata/${MACHINE}
 
@@ -7527,7 +7571,9 @@ system and gives an overview of their function and contents.
    :term:`PKGDEST`
       Points to the parent directory for files to be packaged after they
       have been split into individual packages. This directory defaults to
-      the following::
+      the following:
+
+      .. code-block:: text
 
          ${WORKDIR}/packages-split
 
@@ -7538,7 +7584,9 @@ system and gives an overview of their function and contents.
    :term:`PKGDESTWORK`
       Points to a temporary work area where the
       :ref:`ref-tasks-package` task saves package metadata.
-      The :term:`PKGDESTWORK` location defaults to the following::
+      The :term:`PKGDESTWORK` location defaults to the following:
+
+      .. code-block:: text
 
          ${WORKDIR}/pkgdata
 
@@ -8795,7 +8843,9 @@ system and gives an overview of their function and contents.
       As an example, assume a :term:`Source Directory`
       top-level folder named ``bitbake-builds`` and a default :term:`Build Directory` at
       ``bitbake-builds/build``. In this case, the work directory the build system
-      uses to keep the unpacked recipe for ``db`` is the following::
+      uses to keep the unpacked recipe for ``db`` is the following:
+
+      .. code-block:: text
 
          bitbake-builds/build/tmp/work/qemux86-poky-linux/db/5.1.19-r3/sources/db-5.1.19
 
@@ -8950,7 +9000,9 @@ system and gives an overview of their function and contents.
       The manifest file for the host part of the SDK. This file lists all
       the installed packages that make up the host part of the SDK. The
       file contains package information on a line-per-package basis as
-      follows::
+      follows:
+
+      .. code-block:: text
 
          packagename packagearch version
 
@@ -9081,7 +9133,9 @@ system and gives an overview of their function and contents.
       The manifest file for the target part of the SDK. This file lists all
       the installed packages that make up the target part of the SDK. The
       file contains package information on a line-per-package basis as
-      follows::
+      follows:
+
+      .. code-block:: text
 
          packagename packagearch version
 
@@ -9161,7 +9215,9 @@ system and gives an overview of their function and contents.
 
    :term:`SDKIMAGE_FEATURES`
       Equivalent to :term:`IMAGE_FEATURES`. However, this variable applies to
-      the SDK generated from an image using the following command::
+      the SDK generated from an image using the following command:
+
+      .. code-block:: console
 
          $ bitbake -c populate_sdk imagename
 
@@ -9289,7 +9345,9 @@ system and gives an overview of their function and contents.
 
        SIGGEN_LOCKEDSIGS += "bc:do_compile:09772aa4532512baf96d433484f27234d4b7c11dd9cda0d6f56fa1b7ce6f25f0"
 
-     You can obtain the signature of all the tasks for the recipe ``bc`` using::
+     You can obtain the signature of all the tasks for the recipe ``bc`` using:
+
+     .. code-block:: console
 
        $ bitbake -S none bc
 
@@ -9439,14 +9497,18 @@ system and gives an overview of their function and contents.
 
          The recommended way to do that is by setting the following parameters
          in ``$HOME/.netrc`` (``$HOME`` being the :term:`build host` home
-         directory)::
+         directory):
+
+         .. code-block:: text
 
             machine example.com
             login <user>
             password <password>
 
          This file requires permissions set to ``400`` or ``600`` to prevent
-         other users from reading the file::
+         other users from reading the file:
+
+         .. code-block:: console
 
             $ chmod 600 "$HOME/.netrc"
 
@@ -9520,7 +9582,9 @@ system and gives an overview of their function and contents.
          ANNOTATION2 = "Second annotation for recipe"
          SPDX_CUSTOM_ANNOTATION_VARS = "ANNOTATION1 ANNOTATION2"
 
-      This will add a new block to the recipe ``.sdpx.json`` output::
+      This will add a new block to the recipe ``.sdpx.json`` output:
+
+      .. code-block:: json
 
          "annotations": [
            {
@@ -9963,7 +10027,9 @@ system and gives an overview of their function and contents.
 
       To make such a change, it is recommended to customize the
       ``psplash`` recipe in a custom layer. Here is an example structure for
-      an ``ACME`` board::
+      an ``ACME`` board:
+
+      .. code-block:: text
 
           meta-acme/recipes-core/psplash
           ├── files
@@ -11230,7 +11296,9 @@ system and gives an overview of their function and contents.
       packages specified by this variable are part of the toolchain set
       that runs on the :term:`SDKMACHINE`, and each
       package should usually have the prefix ``nativesdk-``. For example,
-      consider the following command when building an SDK::
+      consider the following command when building an SDK:
+
+      .. code-block:: console
 
          $ bitbake -c populate_sdk imagename
 
@@ -11495,7 +11563,9 @@ system and gives an overview of their function and contents.
          UBOOT_CONFIG_BINARY[bar] = "binary2"
 
       It specifies the binary to select as the one to deploy in :term:`DEPLOY_DIR_IMAGE`.
-      The output of a U-Boot build may be more than one binary, for example::
+      The output of a U-Boot build may be more than one binary, for example:
+
+      .. code-block:: text
 
          u-boot.bin
          u-boot-with-spl.bin
@@ -12738,7 +12808,9 @@ system and gives an overview of their function and contents.
       :term:`TMPDIR` directory structure and is specific to
       the recipe being built and the system for which it is being built.
 
-      The :term:`WORKDIR` directory is defined as follows::
+      The :term:`WORKDIR` directory is defined as follows:
+
+      .. code-block:: text
 
          ${TMPDIR}/work/${MULTIMACH_TARGET_SYS}/${PN}/${EXTENDPE}${PV}-${PR}
 
@@ -12757,7 +12829,9 @@ system and gives an overview of their function and contents.
       ``qemux86-poky-linux`` machine target system. Furthermore, suppose
       your recipe is named ``foo_1.3.0-r0.bb``. In this case, the work
       directory the build system uses to build the package would be as
-      follows::
+      follows:
+
+      .. code-block:: text
 
          bitbake-builds/build/tmp/work/qemux86-poky-linux/foo/1.3.0-r0
 

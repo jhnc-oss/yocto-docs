@@ -364,7 +364,9 @@ by reading the ``Cargo.lock`` file in the source tree.
 To do so, create a recipe for your program, for example using
 :doc:`devtool </ref-manual/devtool-reference>`,
 make it inherit the :ref:`ref-classes-cargo` and
-:ref:`ref-classes-cargo-update-recipe-crates` and run::
+:ref:`ref-classes-cargo-update-recipe-crates` and run:
+
+.. code-block:: console
 
    $ bitbake -c update_crates recipe
 
@@ -454,7 +456,9 @@ involves a certain risk, which is also the reason why this feature is not part o
 the main :ref:`ref-classes-cmake` class by default.
 
 One use case is the execution of cross-compiled unit tests with CTest on the build
-machine. If ``CMAKE_CROSSCOMPILING_EMULATOR`` is configured::
+machine. If ``CMAKE_CROSSCOMPILING_EMULATOR`` is configured:
+
+.. code-block:: console
 
    $ cmake --build --target test
 
@@ -749,7 +753,9 @@ By default, this class expects the source code to support recipe builds
 that use the :term:`B` variable to point to the directory in
 which the OpenEmbedded build system places the generated objects built
 from the recipes. By default, the :term:`B` directory is set to the
-following, which is separate from the source directory (:term:`S`)::
+following, which is separate from the source directory (:term:`S`):
+
+.. code-block:: text
 
    ${WORKDIR}/${BPN}-{PV}/
 
@@ -795,7 +801,9 @@ Here is an example that uses this class in an image recipe::
        "
 
 Here is an example that adds two users named "tester-jim" and "tester-sue" and assigns
-passwords. First on host, create the (escaped) password hash::
+passwords. First on host, create the (escaped) password hash:
+
+.. code-block:: console
 
    $ printf "%q" $(mkpasswd -m sha256crypt tester01)
 
@@ -1370,7 +1378,9 @@ The simplest example for building a FIT image is to add::
 
    KERNEL_CLASSES += "kernel-fit-extra-artifacts"
 
-to the machine :term:`configuration file` and to execute::
+to the machine :term:`configuration file` and to execute:
+
+.. code-block:: console
 
    $ bitbake linux-yocto-fitimage
 
@@ -1384,7 +1394,9 @@ lines to the machine configuration file::
    KERNEL_CLASSES += "kernel-fit-extra-artifacts"
    PREFERRED_PROVIDER_virtual/kernel = "linux-yocto-rt"
 
-The FIT image, this time including the RT kernel, is built again by calling::
+The FIT image, this time including the RT kernel, is built again by calling:
+
+.. code-block:: console
 
    $ bitbake linux-yocto-fitimage
 
@@ -1757,7 +1769,9 @@ a couple different ways:
    .. note::
 
       When creating a recipe this way, the recipe name must follow this
-      naming convention::
+      naming convention:
+
+      .. code-block:: text
 
          myrecipe-native.bb
 
@@ -1799,7 +1813,9 @@ couple different ways:
 
    .. note::
 
-      When creating a recipe, you must follow this naming convention::
+      When creating a recipe, you must follow this naming convention:
+
+      .. code-block:: text
 
               nativesdk-myrecipe.bb
 
@@ -1913,7 +1929,9 @@ To achieve that :ref:`ref-classes-overlayfs` provides a ``systemd``
 helper service for mounting overlays. This helper service is named
 ``${PN}-overlays.service`` and can be depended on in your application recipe
 (named ``application`` in the following example) ``systemd`` unit by adding
-to the unit the following::
+to the unit the following:
+
+.. code-block:: systemd
 
   [Unit]
   After=application-overlays.service
@@ -2356,7 +2374,9 @@ established and then populates the SDK. After populating the SDK, the
 contains the cross-compiler and associated tooling, and the target,
 which contains a target root filesystem that is configured for the SDK
 usage. These two images reside in :term:`SDK_OUTPUT`,
-which consists of the following::
+which consists of the following:
+
+.. code-block:: text
 
    ${SDK_OUTPUT}/${SDK_ARCH}-nativesdk-pkgs
    ${SDK_OUTPUT}/${SDKTARGETSYSROOT}/target-pkgs
@@ -2531,11 +2551,15 @@ paths. This is occasionally used in some recipes that create wrong symbolic
 links when their :ref:`ref-classes-native` version is built, and/or would cause
 breakage in the :ref:`overview-manual/concepts:shared state cache`.
 
-For example, if the following symbolic link is found in :term:`D`::
+For example, if the following symbolic link is found in :term:`D`:
+
+.. code-block:: text
 
    /usr/bin/foo -> /sbin/bar
 
-It is replaced by::
+It is replaced by:
+
+.. code-block:: text
 
    /usr/bin/foo -> ../../sbin/bar
 
@@ -3152,7 +3176,9 @@ The tests are commands that run on the target system over ``ssh``. Each
 test is written in Python and makes use of the ``unittest`` module.
 
 The :ref:`ref-classes-testimage` class runs tests on an image when called using the
-following::
+following:
+
+.. code-block:: console
 
    $ bitbake -c testimage image
 
@@ -3172,7 +3198,9 @@ section in the Yocto Project Test Environment Manual.
 
 This class supports running automated tests against software development
 kits (SDKs). The :ref:`ref-classes-testsdk` class runs tests on an SDK when called
-using the following::
+using the following:
+
+.. code-block:: console
 
    $ bitbake -c testsdk image
 
@@ -3378,7 +3406,9 @@ There are three ways to configure the recipe for your machine:
 
    -  ``UBOOT_CONFIG_BINARY[config]``: binary to select as the one to deploy in
       :term:`DEPLOY_DIR_IMAGE`. The output of a U-Boot build may be more than
-      one binary, for example::
+      one binary, for example:
+
+      .. code-block:: text
 
          u-boot.bin
          u-boot-with-spl.bin
@@ -3445,7 +3475,9 @@ There are three ways to configure the recipe for your machine:
 
    -  ``binary``: binary to select as the one to deploy in
       :term:`DEPLOY_DIR_IMAGE`. The output of a U-Boot build may be more than
-      one binary, for example::
+      one binary, for example:
+
+      .. code-block:: text
 
          u-boot.bin
          u-boot-with-spl.bin
@@ -3862,7 +3894,9 @@ If an image is built it will generate a report in :term:`DEPLOY_DIR_IMAGE` for
 all the packages used, it will also generate a file for all recipes used in the
 build.
 
-Example usage::
+Example usage:
+
+.. code-block:: console
 
    $ bitbake -c generate_vex openssl
 
