@@ -456,7 +456,7 @@ the main :ref:`ref-classes-cmake` class by default.
 One use case is the execution of cross-compiled unit tests with CTest on the build
 machine. If ``CMAKE_CROSSCOMPILING_EMULATOR`` is configured::
 
-   cmake --build --target test
+   $ cmake --build --target test
 
 works transparently with QEMU user-mode.
 
@@ -797,7 +797,7 @@ Here is an example that uses this class in an image recipe::
 Here is an example that adds two users named "tester-jim" and "tester-sue" and assigns
 passwords. First on host, create the (escaped) password hash::
 
-   printf "%q" $(mkpasswd -m sha256crypt tester01)
+   $ printf "%q" $(mkpasswd -m sha256crypt tester01)
 
 The resulting hash is set to a variable and used in ``useradd`` command parameters::
 

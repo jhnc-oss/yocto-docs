@@ -2944,7 +2944,7 @@ system and gives an overview of their function and contents.
       Here is an example that adds two users named "tester-jim" and "tester-sue" and assigns
       passwords. First on host, create the (escaped) password hash::
 
-         printf "%q" $(mkpasswd -m sha256crypt tester01)
+         $ printf "%q" $(mkpasswd -m sha256crypt tester01)
 
       The resulting hash is set to a variable and used in ``useradd`` command parameters::
 

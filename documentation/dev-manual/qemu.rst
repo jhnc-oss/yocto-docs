@@ -208,7 +208,7 @@ using an NFS server.
 
    .. code-block:: none
 
-      runqemu-extract-sdk ./tmp/deploy/images/qemux86-64/core-image-sato-qemux86-64.tar.bz2 test-nfs
+      $ runqemu-extract-sdk ./tmp/deploy/images/qemux86-64/core-image-sato-qemux86-64.tar.bz2 test-nfs
 
 #. *Start QEMU:* Once you have extracted the file system, you can run
    ``runqemu`` normally with the additional location of the file system.
@@ -218,7 +218,7 @@ using an NFS server.
 
    .. code-block:: none
 
-      runqemu qemux86-64 ./test-nfs
+      $ runqemu qemux86-64 ./test-nfs
 
 .. note::
 
