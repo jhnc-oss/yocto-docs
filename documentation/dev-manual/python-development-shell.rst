@@ -37,7 +37,9 @@ helpful when debugging a build or preparing software to be used with the
 OpenEmbedded build system.
 
 Here is an example that uses ``pydevshell`` on a target named
-``matchbox-desktop``::
+``matchbox-desktop``:
+
+.. code-block:: console
 
    $ bitbake matchbox-desktop -c pydevshell
 

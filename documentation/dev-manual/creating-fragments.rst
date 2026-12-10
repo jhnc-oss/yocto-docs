@@ -33,7 +33,9 @@ directive>` directive in :oe_git:`bitbake.conf </openembedded-core/tree/meta/con
 
 You can create one or more :term:`configuration fragment` files in your
 :term:`layer` in this directory. Let's take the following example, where
-``custom-fragment.conf`` is our custom fragment file::
+``custom-fragment.conf`` is our custom fragment file:
+
+.. code-block:: text
 
    meta-custom
    ├── conf
@@ -84,7 +86,9 @@ threads :term:`BitBake` will use with the :term:`BB_NUMBER_THREADS` and
 For now, our fragment exists and is listed by the
 :ref:`ref-bitbake-config-build-list-fragments` command, but is not enabled. To
 enable this fragment, use the :ref:`ref-bitbake-config-build-enable-fragment`
-command::
+command:
+
+.. code-block:: console
 
    $ bitbake-config-build enable-fragment meta-custom/custom-fragment
 
@@ -95,7 +99,9 @@ command::
    the :ref:`structure-conf-layer.conf` file of your layer.
 
 Standard Configuration fragments can be organized in a more complex way. For
-example, it's possible to create sub-directories to organize your fragments::
+example, it's possible to create sub-directories to organize your fragments:
+
+.. code-block:: text
 
    meta-custom
    ├── conf
@@ -141,6 +147,8 @@ configuration file:
    the retained solution to create new built-in fragments.
 
 You can then use the :ref:`ref-bitbake-config-build-enable-fragment` command to
-set a value to the ``CUSTOM_VARIABLE`` variable::
+set a value to the ``CUSTOM_VARIABLE`` variable:
+
+.. code-block:: console
 
    $ bitbake-config-build enable-fragment custom-builtin-fragment/somevalue

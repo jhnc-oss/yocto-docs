@@ -51,13 +51,17 @@ Follow these general steps to create your layer without using tools:
       $ bitbake-layers create-layer your_layer_name
 
    While not strictly required, prepend the name of the directory with
-   the string "meta-". For example::
+   the string "meta-". For example:
+
+   .. code-block:: text
 
       meta-mylayer
       meta-GUI_xyz
       meta-mymachine
 
-   With rare exceptions, a layer's name follows this form::
+   With rare exceptions, a layer's name follows this form:
+
+   .. code-block:: text
 
       meta-root_name
 
@@ -340,7 +344,9 @@ the COMMON and DISTRO related tests. Furthermore, if your layer is a BSP
 layer, the layer must pass the COMMON and BSP set of tests.
 
 To execute the script, enter the following commands from your build
-directory::
+directory:
+
+.. code-block:: console
 
    $ source oe-init-build-env
    $ yocto-check-layer your_layer_directory
@@ -349,13 +355,17 @@ Be sure to provide the actual directory for your
 layer as part of the command.
 
 You should pass the dependencies of your layer using the ``--dependency``
-argument::
+argument:
+
+.. code-block:: console
 
    $ source oe-init-build-env
    $ yocto-check-layer --dependency <layer1_directory> <layer2_directory> ... -- your_layer_directory
 
 For :term:`BSP <Board Support Package (BSP)>` layers, the ``--machines``
-argument should be passed as part of the command::
+argument should be passed as part of the command:
+
+.. code-block:: console
 
    $ source oe-init-build-env
    $ yocto-check-layer --machines <machine1> <machine2> ... -- your_layer_directory
@@ -380,13 +390,17 @@ with one class:
 -  ``distro``: ``DistroCheckLayer``, in :oe_git:`distro.py
    </openembedded-core/tree/scripts/lib/checklayer/cases/distro.py>`.
 
-For example, to run all the BSP tests::
+For example, to run all the BSP tests:
+
+.. code-block:: console
 
    $ source oe-init-build-env
    $ yocto-check-layer --run-tests bsp --machines <machine1> <machine2> ... -- your_layer_directory
 
 Or to run only the ``test_world`` test listed below as
-``common.test_world``, and the ``test_machine_signatures`` one::
+``common.test_world``, and the ``test_machine_signatures`` one:
+
+.. code-block:: console
 
    $ source oe-init-build-env
    $ yocto-check-layer --run-tests common.CommonCheckLayer.test_world \
@@ -669,7 +683,9 @@ with their paths and priorities and on ``.bbappend`` files and their
 applicable recipes can help to reveal potential problems.
 
 For help on the BitBake layer management tool, use the following
-command::
+command:
+
+.. code-block:: console
 
    $ bitbake-layers --help
 
@@ -716,7 +732,9 @@ The following list describes the available commands:
       variable values, you need to tidy these up yourself. Consider the
       following example. Here, the ``bitbake-layers`` command adds the
       line ``#### bbappended ...`` so that you know where the following
-      lines originate::
+      lines originate:
+
+      .. code-block:: text
 
          ...
          DESCRIPTION = "A useful utility"
@@ -730,7 +748,9 @@ The following list describes the available commands:
          EXTRA_OECONF += "--enable-somethingelse"
 
 
-      Ideally, you would tidy up these utilities as follows::
+      Ideally, you would tidy up these utilities as follows:
+
+      .. code-block:: text
 
          ...
          DESCRIPTION = "Customized utility"
@@ -767,7 +787,9 @@ Once you create your general layer, you must add it to your
 makes the OpenEmbedded build system aware of your layer so that it can
 search it for metadata.
 
-Add your layer by using the ``bitbake-layers add-layer`` command::
+Add your layer by using the ``bitbake-layers add-layer`` command:
+
+.. code-block:: console
 
    $ bitbake-layers add-layer your_layer_name
 
@@ -807,7 +829,9 @@ Once you have a working build with the correct set of layers, it is beneficial
 to capture the layer setup --- what they are, which repositories they come from
 and which SCM revisions they're at --- into a configuration file, so that this
 setup can be easily replicated later, perhaps on a different machine. Here's
-how to do this::
+how to do this:
+
+.. code-block:: console
 
    $ bitbake-layers create-layers-setup /srv/work/alex/meta-alex/
    NOTE: Starting bitbake server...
@@ -826,7 +850,9 @@ above:
 #. Clone the bootstrap layer or some other repository to obtain
    the json config and the setup script that can use it.
 
-#. Run the script directly with no options::
+#. Run the script directly with no options:
+
+   .. code-block:: console
 
       alex@Zen2:/srv/work/alex/my-build$ meta-alex/setup-layers
       Note: not checking out source meta-alex, use --force-bootstraplayer-checkout to override.
