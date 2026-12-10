@@ -30,7 +30,7 @@ example could be ``qemux86-64`` which looks like::
                      "IMAGE_FSTYPES:append = ' wic wic.bmap'"
                     ]
         }
-   },
+   }
 
 And to expand that, you need the ``arch-qemu`` entry from
 the ``templates`` section, which looks like::
@@ -52,7 +52,7 @@ the ``templates`` section, which looks like::
                "EXTRACMDS" : ["${SCRIPTSDIR}/checkvnc; DISPLAY=:1 oe-selftest ${HELPERSTMACHTARGS} -j 15"],
                "ADDLAYER" : ["${BUILDDIR}/../meta-selftest"]
          }
-   },
+   }
 
 Combining these two entries you can see that ``qemux86-64`` is a three step
 build where ``bitbake BBTARGETS`` would be run, then ``bitbake SANITYTARGETS``
