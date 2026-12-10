@@ -67,7 +67,9 @@ may be the same as a :term:`DISTRO` override causing some confusion. We do
 plan to try and improve consistency as these issues are identified.
 
 To help with migration of layers, a script has been provided in OE-Core.
-Once configured with the overrides used by a layer, this can be run as::
+Once configured with the overrides used by a layer, this can be run as:
+
+.. code-block:: text
 
    <oe-core>/scripts/contrib/convert-overrides.py <layerdir>
 
