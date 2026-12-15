@@ -180,8 +180,9 @@ New Features / Enhancements in 5.1
    -  Hashserv: add a batch stream API that reduces the round trip latency on the
       server.
 
-   -  The :ref:`ref-classes-prserv` class now uses a shared sqlite3 database to
-      allow multiple processes to access the database.
+   -  The :ref:`PR service <dev-manual/packages:working with a pr service>` now
+      uses a shared sqlite3 database to allow multiple processes to access the
+      database.
 
    -  The Python codeparser now skips the checksumming of external Python
       modules imported with ``from module import something``.
