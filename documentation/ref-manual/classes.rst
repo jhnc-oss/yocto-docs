@@ -2659,21 +2659,6 @@ The :ref:`ref-classes-primport` class provides functionality for importing
    This class is not intended to be used directly. Rather, it is enabled
    when using "``bitbake-prserv-tool import``".
 
-.. _ref-classes-prserv:
-
-``prserv``
-==========
-
-The :ref:`ref-classes-prserv` class provides functionality for using a :ref:`PR
-service <dev-manual/packages:working with a pr service>` in order to
-automatically manage the incrementing of the :term:`PR`
-variable for each recipe.
-
-This class is enabled by default because it is inherited by the
-:ref:`ref-classes-package` class. However, the OpenEmbedded
-build system will not enable the functionality of this class unless
-:term:`PRSERV_HOST` has been set.
-
 .. _ref-classes-ptest:
 
 ``ptest``
