@@ -2754,14 +2754,6 @@ that uses the SCons build system. You can use the :term:`EXTRA_OESCONS`
 variable to specify additional configuration options you want to pass SCons
 command line.
 
-.. _ref-classes-sdl:
-
-``sdl``
-=======
-
-The :ref:`ref-classes-sdl` class supports recipes that need to build software that uses
-the Simple DirectMedia Layer (SDL) library.
-
 .. _ref-classes-python_setuptools_build_meta:
 
 ``python_setuptools_build_meta``
