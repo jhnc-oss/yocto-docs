@@ -1084,15 +1084,6 @@ the main package, set
 :term:`GTKIMMODULES_PACKAGES` to specify
 the packages containing the modules.
 
-.. _ref-classes-gzipnative:
-
-``gzipnative``
-==============
-
-The :ref:`ref-classes-gzipnative` class enables the use of different native versions of
-``gzip`` and ``pigz`` rather than the versions of these tools from the
-build host.
-
 .. _ref-classes-icecc:
 
 ``icecc``
