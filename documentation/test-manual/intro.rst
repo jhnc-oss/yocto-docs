@@ -432,6 +432,28 @@ builds. There is no data store available for these tests since the tests
 launch the ``bitbake`` command and exist outside of its context. As a
 result, common BitBake library functions (``bb.\*``) are also unavailable.
 
+Adding your own tests to ``oe-selftest``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Adding your own tests to the list of tests that ``oe-selftest`` is as easy as
+creating the following directory layout in your layer:
+
+.. code-block:: text
+
+   lib
+   └── oeqa
+       └── selftest
+           └── cases
+               ├── suite1.py
+               ├── ...
+               └── suiteN.py
+
+Any tests inheriting the :py:class:`OESelftestTestCase` class in these files
+will make it into the list of tests the ``oe-selftest`` command can execute.
+This can be verified with the ``oe-selftest --list-tests`` command.
+
+The :oecore_path:`meta-skeleton` layer contains an example of such a test.
+
 ``testimage``
 -------------
 
