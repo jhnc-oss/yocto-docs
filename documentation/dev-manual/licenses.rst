@@ -524,3 +524,6 @@ the license from the fetched source::
 
    NO_GENERIC_LICENSE[Firmware-Abilis] = "LICENSE.Abilis.txt"
 
+.. only:: builder_html
+
+   .. tags:: license-compliance, target-configuration

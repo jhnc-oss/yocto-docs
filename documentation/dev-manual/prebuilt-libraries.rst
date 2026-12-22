@@ -209,3 +209,6 @@ versioned library example. The "magic" is setting the :term:`SOLIBS` and
            install -m 0755 ${UNPACKDIR}/libfoo.so ${D}${libdir}
    }
 
+.. only:: builder_html
+
+   .. tags:: libraries

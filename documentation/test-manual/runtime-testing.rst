@@ -616,3 +616,6 @@ Once the test is complete, the packages are removed from the DUT:
          ]
      }
 
+.. only:: builder_html
+
+   .. tags:: runtime-testing

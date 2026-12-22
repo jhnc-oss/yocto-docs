@@ -85,3 +85,6 @@ If you want to set up your own error reporting server, you can obtain
 the code from the Git repository at :yocto_git:`/error-report-web/`.
 Instructions on how to set it up are in the README document.
 
+.. only:: builder_html
+
+   .. tags:: cli-tool, contributing, debugging

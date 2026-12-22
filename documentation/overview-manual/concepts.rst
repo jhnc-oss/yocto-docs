@@ -2395,3 +2395,7 @@ executes to accomplish that.
 
 .. image:: svg/bitbake_tasks_map.*
    :width: 100%
+
+.. only:: builder_html
+
+   .. tags:: fakeroot, hash-equivalence, oe-concepts, pseudo, toolchains, sstate

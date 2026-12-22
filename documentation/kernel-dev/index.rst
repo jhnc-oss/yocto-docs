@@ -17,4 +17,8 @@ Yocto Project Linux Kernel Development Manual
    maint-appx
    faq
 
+.. only:: builder_html
+
+   .. tags:: linux-kernel
+
 .. include:: /boilerplate.rst

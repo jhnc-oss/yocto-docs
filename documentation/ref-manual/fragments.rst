@@ -305,3 +305,7 @@ The ``oe-core/yocto-autobuilder/multilib-x86-lib64`` fragment enables
 :ref:`multilib <dev-manual/libraries:Combining Multiple Versions of Library
 Files into One Image>` configurations for supporting 64-bit libraries on 32-bit
 :wikipedia:`X86 <X86>` builds.
+
+.. only:: builder_html
+
+   .. tags:: cli-tool, config-fragments

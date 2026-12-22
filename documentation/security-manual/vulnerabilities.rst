@@ -521,3 +521,6 @@ Example of output for a CVE rejected by the Linux CNA:
       "description": "Rejected by CNA"
    }
 
+.. only:: builder_html
+
+   .. tags:: security

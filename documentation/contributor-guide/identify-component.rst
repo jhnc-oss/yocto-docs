@@ -20,3 +20,7 @@ If the issue is in the core metadata layer (OpenEmbedded-Core) or in BitBake,
 issues can be reported in the :yocto_bugs:`Yocto Project Bugzilla <>`. The
 :yocto_lists:`yocto </g/yocto>` mailing list is a general "catch-all" location
 where questions can be sent if you can't work out where something should go.
+
+.. only:: builder_html
+
+   .. tags:: contributing

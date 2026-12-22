@@ -220,3 +220,6 @@ unsets the variable in a configuration file::
 Having no default hostname in the filesystem is suitable for
 environments that use dynamic hostnames such as virtual machines.
 
+.. only:: builder_html
+
+   .. tags:: image-customization

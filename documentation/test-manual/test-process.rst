@@ -97,3 +97,7 @@ The next steps include:
 
 -  A final decision on whether to release is made by the YP TSC who have
    final oversight on release readiness.
+
+.. only:: builder_html
+
+   .. tags:: release-process

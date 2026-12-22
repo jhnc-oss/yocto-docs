@@ -379,3 +379,7 @@ For files that are included with the :ref:`include
 <ref-manual/kickstart:Directive: include>` directive presented above, variable
 expansion is *always* done by :term:`wic`'s own parser, using the
 :term:`WICVARS` variable.
+
+.. only:: builder_html
+
+   .. tags:: wic

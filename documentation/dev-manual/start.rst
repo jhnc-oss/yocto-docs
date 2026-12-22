@@ -549,3 +549,7 @@ Where To Go From Here
 -  Configure your build: follow :ref:`overview-manual/concepts:User Configuration`.
 
 -  Learn how and what to build with :term:`BitBake`: follow :doc:`/dev-manual/building`.
+
+.. only:: builder_html
+
+   .. tags:: host-configuration

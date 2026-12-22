@@ -79,3 +79,7 @@ build system uses to build the package would be as follows:
    To learn how to use ``devtool`` to add, modify, upgrade recipes and more,
    see the :ref:`dev-manual/devtool:Using the \`\`devtool\`\` command-line tool`
    section of this Development Tasks Manual.
+
+.. only:: builder_html
+
+   .. tags:: debugging

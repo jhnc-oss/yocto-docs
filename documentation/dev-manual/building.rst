@@ -868,3 +868,6 @@ directory:
          those recipes to set :term:`SRCREV` to specific versions of the
          software.
 
+.. only:: builder_html
+
+   .. tags:: build-configuration

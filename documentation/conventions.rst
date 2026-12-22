@@ -54,3 +54,7 @@ command:
 
    # This is a comment, not a command to run as root.
    $ bitbake core-image-minimal
+
+.. only:: builder_html
+
+   .. tags:: conventions

@@ -76,3 +76,7 @@ For help on the ``bmaptool`` command, use the following command:
    is simply a transitional package which exists solely to
    ensure backward compatibility and smooth upgrades from
    older installations.
+
+.. only:: builder_html
+
+   .. tags:: cli-tool, flashing

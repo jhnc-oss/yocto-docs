@@ -138,3 +138,6 @@ The Yocto Project provides tools for making your image more secure. You
 can find these tools in the ``meta-security`` layer of the
 :yocto_git:`Yocto Project Source Repositories <>`.
 
+.. only:: builder_html
+
+   .. tags:: security

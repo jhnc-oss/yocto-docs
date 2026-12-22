@@ -96,3 +96,7 @@ See also Joshua Watt's presentations
 at FOSDEM 2023 and
 `SPDX in the Yocto Project <https://fosdem.org/2024/schedule/event/fosdem-2024-3318-spdx-in-the-yocto-project/>`__
 at FOSDEM 2024.
+
+.. only:: builder_html
+
+   .. tags:: license-compliance, security

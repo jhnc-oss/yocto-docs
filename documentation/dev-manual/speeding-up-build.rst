@@ -107,3 +107,6 @@ that can help you speed up the build:
          the static libraries. If so, you might need to exclude them as
          well.
 
+.. only:: builder_html
+
+   .. tags:: host-configuration

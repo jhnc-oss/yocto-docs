@@ -166,3 +166,7 @@ on layers:
 
 Layers can also be cloned and automatically setup with ``bitbake-setup``: see the
 :doc:`bitbake:bitbake-user-manual/bitbake-user-manual-environment-setup`.
+
+.. only:: builder_html
+
+   .. tags:: oe-concepts

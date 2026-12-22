@@ -92,3 +92,6 @@ the CLI, you need to do the following after your image is built:
 
       user@machine:~$ weston
 
+.. only:: builder_html
+
+   .. tags:: image-customization

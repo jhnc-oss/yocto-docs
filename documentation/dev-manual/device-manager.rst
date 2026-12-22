@@ -72,3 +72,6 @@ your :ref:`structure-build-conf-local.conf` configuration file::
    # VIRTUAL-RUNTIME_dev_manager = "busybox-mdev"
    # VIRTUAL-RUNTIME_dev_manager = "systemd"
 
+.. only:: builder_html
+
+   .. tags:: build-configuration

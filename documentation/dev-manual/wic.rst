@@ -795,3 +795,6 @@ the existing kernel, and then inserts a new kernel:
 
       Using ``bmaptool`` is generally 10 to 20 times faster than using ``dd``.
 
+.. only:: builder_html
+
+   .. tags:: cli-tool, flashing, wic

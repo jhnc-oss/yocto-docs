@@ -17,3 +17,7 @@ Today, BitBake is the primary build tool of OpenEmbedded based projects, such as
 the Yocto Project.
 
 The BitBake documentation can be found :doc:`here <bitbake:index>`.
+
+.. only:: builder_html
+
+   .. tags:: bitbake

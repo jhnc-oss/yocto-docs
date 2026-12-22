@@ -882,3 +882,6 @@ above:
    Both the ``create-layers-setup`` and the ``setup-layers`` provided several additional options
    that customize their behavior - you are welcome to study them via ``--help`` command line parameter.
 
+.. only:: builder_html
+
+   .. tags:: oe-concepts

@@ -389,3 +389,7 @@ takes the Autobuilder workers several hours.
 Finally, in addition to the Autobuilder's tests, the Yocto Project QA
 team also performs testing on a variety of platforms, which includes
 actual hardware, to ensure expected results.
+
+.. only:: builder_html
+
+   .. tags:: release-process

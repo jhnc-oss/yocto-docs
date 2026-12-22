@@ -320,3 +320,7 @@ We can then add a :ref:`ref-tasks-install` task to ``my-parent-firmware``::
 
 Doing the above will allow the firmware binary to be transferred and packaged
 into the Linux context and rootfs.
+
+.. only:: builder_html
+
+   .. tags:: multiconfig, toolchains

@@ -435,3 +435,6 @@ To manually upgrade recipe versions, follow these general steps:
    builds work and any testing is successful, you can create commits for
    any changes in the layer holding your upgraded recipe.
 
+.. only:: builder_html
+
+   .. tags:: devtool

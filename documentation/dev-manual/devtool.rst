@@ -1834,3 +1834,7 @@ target machine.
    device (e.g. RPM or OPKG). Consequently, you should not intermingle
    ``devtool deploy-target`` and package manager operations on the target
    device. Doing so could result in a conflicting set of files.
+
+.. only:: builder_html
+
+   .. tags:: app-dev, cli-tool, devtool

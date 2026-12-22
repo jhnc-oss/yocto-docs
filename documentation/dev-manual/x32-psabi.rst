@@ -54,3 +54,6 @@ the x32 psABI. Here is an example:
 
    $ bitbake core-image-sato
 
+.. only:: builder_html
+
+   .. tags:: target-configuration

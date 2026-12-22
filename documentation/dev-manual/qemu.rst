@@ -501,3 +501,7 @@ command line:
       readable or writable and "slirp-enabled".
 
 -  ``publicvnc``: Enables a VNC server open to all hosts.
+
+.. only:: builder_html
+
+   .. tags:: debugging, qemu

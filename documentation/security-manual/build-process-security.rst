@@ -48,3 +48,7 @@ consider that:
    being set up in such a way that if such an issue were ever discovered, which at
    some point could happen, the build environments themselves could be simply
    destroyed and rebuilt cleanly, i.e. they're disposable.
+
+.. only:: builder_html
+
+   .. tags:: security

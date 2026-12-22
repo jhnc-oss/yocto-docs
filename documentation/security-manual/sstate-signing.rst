@@ -283,3 +283,7 @@ Let's verify that signature verification works:
 
    As you can see, this does not prevent :term:`BitBake` from continuing, but
    the real task is executed instead of re-using the shared state.
+
+.. only:: builder_html
+
+   .. tags:: host-configuration, security, sstate

@@ -634,3 +634,7 @@ source licensing during the lifecycle of a product created using the
 Yocto Project, see the
 ":ref:`dev-manual/licenses:maintaining open source license compliance during your product's lifecycle`"
 section in the Yocto Project Development Tasks Manual.
+
+.. only:: builder_html
+
+   .. tags:: host-configuration

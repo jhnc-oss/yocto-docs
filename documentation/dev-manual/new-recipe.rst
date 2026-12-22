@@ -1687,3 +1687,6 @@ in the BitBake User Manual.
    might wish to use. If in doubt, you should check with multiple
    implementations --- including those from BusyBox.
 
+.. only:: builder_html
+
+   .. tags:: oe-concepts

@@ -87,3 +87,6 @@ make sure that you configure processes and applications that attempt
 these types of writes do so to directories with write access (e.g.
 ``/tmp`` or ``/var/run``).
 
+.. only:: builder_html
+
+   .. tags:: security

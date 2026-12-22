@@ -194,3 +194,7 @@ module, the following logs are shown:
 Some artifacts may be found (returning 200 above). Some others will not be found
 because the expected artifacts on the client is not present on the server, in
 which case the client will rebuild the task (and its dependencies).
+
+.. only:: builder_html
+
+   .. tags:: host-configuration, sstate

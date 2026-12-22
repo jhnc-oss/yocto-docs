@@ -18,4 +18,8 @@ Yocto Project Application Development and Software Development Kits (SDK/eSDK) M
    appendix-customizing
    appendix-customizing-standard
 
+.. only:: builder_html
+
+   .. tags:: sdk, toolchains
+
 .. include:: /boilerplate.rst

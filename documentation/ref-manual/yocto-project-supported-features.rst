@@ -265,3 +265,7 @@ it is on a best effort only basis.
      - No maintainers
      - qemuppc64,
        qemuppc64-tc
+
+.. only:: builder_html
+
+   .. tags:: governance

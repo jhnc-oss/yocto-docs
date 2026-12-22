@@ -139,3 +139,7 @@ This is fine, however if you do this you should keep the following in mind:
 -  More generally, the Poky distribution configuration enables a lot more
    than you likely need for your production use case. You should evaluate *every*
    configuration choice made in your copy to determine if it is needed.
+
+.. only:: builder_html
+
+   .. tags:: build-configuration, distro

@@ -11,4 +11,8 @@ Yocto Project Security Reference
    security-team
    reporting-vulnerabilities
 
+.. only:: builder_html
+
+   .. tags:: security
+
 .. include:: /boilerplate.rst

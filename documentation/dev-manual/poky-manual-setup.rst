@@ -160,3 +160,7 @@ an entire Linux distribution, including the toolchain, from source.
 
 #.  **Exit QEMU:** Exit QEMU by either clicking on the shutdown icon or by typing
     ``Ctrl-C`` in the QEMU transcript window from which you evoked QEMU.
+
+.. only:: builder_html
+
+   .. tags:: build-configuration

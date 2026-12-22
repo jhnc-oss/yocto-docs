@@ -95,3 +95,6 @@ Follow these general steps:
 
       SRC_URI += "file://my_changes.patch"
 
+.. only:: builder_html
+
+   .. tags:: app-dev, cli-tool

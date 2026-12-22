@@ -341,3 +341,7 @@ maintenance burdens. The big downside to the work was only having Richard to
 oversee it, so in the short term, the burn out problem became much worse,
 the opposite hope of the work. Overall for the project, this work was a
 huge success though and moved the project forward in many different areas.
+
+.. only:: builder_html
+
+   .. tags:: governance

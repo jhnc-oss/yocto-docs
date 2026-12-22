@@ -976,3 +976,7 @@ branches in both the "openembedded-core" and "meta-yocto" repositories.
 Other layers may have similar testing branches but there is no formal
 requirement or standard for these so please check the documentation for the
 layers you are contributing to.
+
+.. only:: builder_html
+
+  .. tags:: contributing

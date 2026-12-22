@@ -151,3 +151,7 @@ details.
    This variable has no effect when any of :term:`BB_PRESSURE_MAX_CPU`,
    :term:`BB_PRESSURE_MAX_IO` or :term:`BB_PRESSURE_MAX_MEMORY` is set, as it
    was designed for systems that do not have pressure information available.
+
+.. only:: builder_html
+
+   .. tags:: host-configuration

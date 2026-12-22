@@ -15,4 +15,8 @@ Toaster User Manual
    setup-and-use
    reference
 
+.. only:: builder_html
+
+   .. tags:: host-configuration
+
 .. include:: /boilerplate.rst

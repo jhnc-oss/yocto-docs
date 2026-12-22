@@ -68,3 +68,6 @@ variation of the BitBake command guarantees that you have all the
 sources for that BitBake target should you disconnect from the Internet
 and want to do the build later offline.
 
+.. only:: builder_html
+
+   .. tags:: host-configuration

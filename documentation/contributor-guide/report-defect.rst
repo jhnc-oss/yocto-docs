@@ -65,3 +65,7 @@ medium and long term. We do encourage people to file bugs so issues are
 at least known about. It helps other users when they find somebody having
 the same issue as they do, and an issue that is unknown is much less likely
 to ever be fixed!
+
+.. only:: builder_html
+
+   .. tags:: contributing

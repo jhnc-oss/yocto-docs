@@ -84,3 +84,6 @@ terminal window.
    -  It is also worth noting that ``devshell`` still works over X11
       forwarding and similar situations.
 
+.. only:: builder_html
+
+   .. tags:: debugging

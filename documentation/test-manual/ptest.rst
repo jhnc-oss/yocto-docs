@@ -190,3 +190,7 @@ test. Here is what you have to do for each recipe:
    ``install-ptest`` to run the tests. If this is not enough, you need
    to create a ``do_install_ptest`` function and make sure it gets
    called after the "make install-ptest" completes.
+
+.. only:: builder_html
+
+   .. tags:: runtime-testing

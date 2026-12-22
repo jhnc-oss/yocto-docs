@@ -15,4 +15,8 @@ Yocto Project Profiling and Tracing Manual
    usage
    examples
 
+.. only:: builder_html
+
+   .. tags:: debugging, profiling
+
 .. include:: /boilerplate.rst

@@ -69,3 +69,6 @@ development source for numerous packages.
    The ``poky-bleeding`` distribution is not tested on a regular basis. Keep
    this in mind if you use it.
 
+.. only:: builder_html
+
+   .. tags:: host-configuration

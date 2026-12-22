@@ -63,3 +63,7 @@ Run ``sstate-cache-management.py`` for more details about this script.
    As this command is much more cautious and selective, removing only cache files,
    it will execute much slower than the simple ``find`` command described above.
    Therefore, it may not be your best option to trim huge cache directories.
+
+.. only:: builder_html
+
+   .. tags:: host-configuration

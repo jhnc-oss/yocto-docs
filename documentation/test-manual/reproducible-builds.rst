@@ -167,3 +167,7 @@ You can have finer control on the test with:
 - :term:`OEQA_REPRODUCIBLE_TEST_TARGET`: lists recipes to be built,
 - :term:`OEQA_REPRODUCIBLE_TEST_SSTATE_TARGETS`: lists recipes that will
   be built using :ref:`Shared State <overview-manual/concepts:Shared State>`.
+
+.. only:: builder_html
+
+   .. tags:: reproducibility

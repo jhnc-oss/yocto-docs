@@ -155,3 +155,6 @@ Here are know issues in GObject Introspection Support:
    under 32-bit host machines. In particular, "qemumips64" is known to
    not work under i686.
 
+.. only:: builder_html
+
+   .. tags:: target-configuration

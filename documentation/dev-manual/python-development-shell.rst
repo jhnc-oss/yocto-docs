@@ -51,3 +51,6 @@ controls what type of shell is opened.
 When you are finished using ``pydevshell``, you can exit the shell
 either by using Ctrl+d or closing the terminal window.
 
+.. only:: builder_html
+
+   .. tags:: debugging

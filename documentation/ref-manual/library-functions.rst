@@ -70,3 +70,7 @@ Reference documentation for modules in :oecore_path:`meta/lib/oe`.
       integer,
       path,
       regex,
+
+.. only:: builder_html
+
+   .. tags:: core-api

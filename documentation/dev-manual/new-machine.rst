@@ -118,3 +118,6 @@ Here is an example for "qemuarm" machine:
    DISPLAY_DPI=150
    DISPLAY_SUBPIXEL_ORDER=vrgb
 
+.. only:: builder_html
+
+   .. tags:: oe-concepts

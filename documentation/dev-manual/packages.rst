@@ -1199,3 +1199,6 @@ packages::
 
    PACKAGE_ADD_METADATA_IPK = "Vendor: CustomIpk\nGroup:Applications/Spreadsheets"
 
+.. only:: builder_html
+
+   .. tags:: packaging

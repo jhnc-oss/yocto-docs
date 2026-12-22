@@ -131,3 +131,7 @@ as:
 .. code-block:: text
 
    NOTE: Task <recipe.bb>:do_<task> unihash changed to dc0da29c62a2d78d8d853fbb9c173778fe7d6fa4a68c67494b17afffe8ca1894
+
+.. only:: builder_html
+
+   .. tags:: hash-equivalence, host-configuration

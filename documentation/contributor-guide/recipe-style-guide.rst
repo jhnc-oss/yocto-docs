@@ -452,3 +452,7 @@ you can use `Git` configuration settings:
 
 .. note::
    Patches generated or updated by ``devtool`` are created with no signature.
+
+.. only:: builder_html
+
+   .. tags:: contributing, conventions

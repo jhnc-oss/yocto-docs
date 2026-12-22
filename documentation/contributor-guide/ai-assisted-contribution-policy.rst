@@ -201,3 +201,7 @@ the project's `Code of Conduct`_ policy.
 
 .. _Linux Foundation Generative AI Policy: https://www.linuxfoundation.org/legal/generative-ai
 .. _Code of Conduct: https://www.yoctoproject.org/code-of-conduct
+
+.. only:: builder_html
+
+   .. tags:: contributing, conventions

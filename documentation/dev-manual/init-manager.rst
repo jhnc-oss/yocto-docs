@@ -160,3 +160,7 @@ increasing levels of complexity and functionality:
 
 .. [#footnote-systemd-size] Using systemd increases the ``core-image-minimal``
    image size by 160\% for ``qemux86-64`` on Mickledore (4.2), compared to SysVinit.
+
+.. only:: builder_html
+
+   .. tags:: target-configuration

@@ -152,3 +152,7 @@ set a value to the ``CUSTOM_VARIABLE`` variable:
 .. code-block:: console
 
    $ bitbake-config-build enable-fragment custom-builtin-fragment/somevalue
+
+.. only:: builder_html
+
+   .. tags:: build-configuration, config-fragments

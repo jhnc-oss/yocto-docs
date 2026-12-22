@@ -240,3 +240,6 @@ the following in your recipe::
 
    DEPENDS = "clutter-1.8"
 
+.. only:: builder_html
+
+   .. tags:: libraries, target-configuration

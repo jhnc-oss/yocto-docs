@@ -730,3 +730,7 @@ and create a remote debugging configuration for the recipe. Similarly to
 For further details on the ``devtool ide-sdk`` command, see the
 ":doc:`/sdk-manual/extensible`" chapter in the Yocto Project Application
 Development and the Extensible Software Development Kit (eSDK) manual.
+
+.. only:: builder_html
+
+   .. tags:: devtool

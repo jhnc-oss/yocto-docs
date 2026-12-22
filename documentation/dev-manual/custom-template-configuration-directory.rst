@@ -56,3 +56,6 @@ when running the ``oe-init-build-env`` setup script. These can be
 edited further if needed to improve or change the build configurations
 available to the users, and provide useful summaries and detailed usage notes.
 
+.. only:: builder_html
+
+   .. tags:: build-configuration

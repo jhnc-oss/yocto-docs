@@ -40,3 +40,7 @@ supporting GNU toolchains released by ARM.
 
 You can find further information by reading about the :term:`TCMODE` variable
 in the Yocto Project Reference Manual's variable glossary.
+
+.. only:: builder_html
+
+   .. tags:: toolchains

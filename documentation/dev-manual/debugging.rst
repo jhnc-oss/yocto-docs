@@ -1364,3 +1364,6 @@ Here are some other tips that you might find useful:
       that are purely internal and have a limited scope (e.g. internal
       variables used to implement a single ``.bbclass`` file).
 
+.. only:: builder_html
+
+   .. tags:: debugging

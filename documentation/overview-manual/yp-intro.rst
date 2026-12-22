@@ -751,3 +751,7 @@ helpful for getting started:
    dependencies for libraries or for other recipes as well as
    configuration and compilation options. Related recipes are
    consolidated into a layer.
+
+.. only:: builder_html
+
+   .. tags:: oe-concepts

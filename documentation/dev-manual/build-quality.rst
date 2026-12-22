@@ -414,3 +414,6 @@ Here is a sample screenshot of the interface:
 .. image:: figures/buildhistory-web.png
    :width: 100%
 
+.. only:: builder_html
+
+   .. tags:: cli-tool, build-configuration
