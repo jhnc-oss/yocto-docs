@@ -166,6 +166,21 @@ lexer is fixed:
 
     .. code-block:: text
 
+## Tagging new sections
+
+When adding a new document, consider adding one or more tags at the bottom of
+the file with the following format:
+
+```rst
+.. only:: builder_html
+
+   .. tags:: <tag1>, <tag2>, ...
+```
+
+When adding tags, try to use one or more of the existing tags (see
+https://docs.yoctoproject.org/_tags/tagsindex.html#tagoverview), unless none of
+these fit for the document being added, then add new one(s).
+
 ## Adding screenshots
 
 The preferred format for adding screenshots is
