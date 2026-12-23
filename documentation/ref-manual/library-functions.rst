@@ -65,7 +65,6 @@ Reference documentation for modules in :oecore_path:`meta/lib/oe`.
 
 .. automodule:: oe.types
    :members:
-      boolean,
       float,
       integer,
       path,
